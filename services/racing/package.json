@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "firebase-admin": "14.5.0",
-    "ws": "8.22.0"
+    "ws": "8.23.0"
   },
   "overrides": {
     "@google-cloud/firestore-api": {
